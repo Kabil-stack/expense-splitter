@@ -157,7 +157,7 @@ button:hover{
   gap: 10px;
 }
 
-@media screen and (max-width: 600px){
+@media screen and (max-width: 760px){
   .friendList{
     width: 270px;
     position: relative;
